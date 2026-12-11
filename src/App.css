@@ -1,0 +1,90 @@
+/* Reset & Page Background */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #a45d5d 0%, #a1c1d1 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #262626;
+  min-height: 100vh;
+}
+
+/* Main Feed Container */
+.posts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 40px 16px;
+}
+
+/* Instagram-Style Gradient Heading */
+.posts h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+}
+
+/* Post Card Container (targets every child div inside .posts) */
+.posts > div {
+  width: 100%;
+  max-width: 380px;
+  background: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.posts > div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* Post Image */
+.posts > div img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #efefef;
+}
+
+/* User Name */
+.posts > div h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 14px 16px 8px;
+  color: #1c1e21;
+}
+
+/* Like Button */
+.posts > div button {
+  margin: 4px 16px 16px;
+  padding: 9px 18px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 65, 108, 0.3);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.posts > div button:hover {
+  opacity: 0.92;
+}
+
+.posts > div button:active {
+  transform: scale(0.94);
+}
